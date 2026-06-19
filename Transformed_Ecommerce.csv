@@ -1,0 +1,51 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,City,State,Product_ID,Product_Name,Category,Price,Quantity,Revenue
+O001,2025-01-05,C001,John Smith,New York,NY,P001,Laptop,Electronics,800,1,800
+O001,2025-01-05,C001,John Smith,New York,NY,P005,Keyboard,Electronics,40,2,80
+O002,2025-01-06,C002,Emma Johnson,Los Angeles,CA,P002,Smartphone,Electronics,600,1,600
+O002,2025-01-06,C002,Emma Johnson,Los Angeles,CA,P006,Mouse,Electronics,25,1,25
+O003,2025-01-07,C003,Michael Brown,Chicago,IL,P003,Tablet,Electronics,300,2,600
+O003,2025-01-07,C003,Michael Brown,Chicago,IL,P016,Notebook,Stationery,5,5,25
+O004,2025-01-08,C004,Olivia Davis,Houston,TX,P004,Monitor,Electronics,250,1,250
+O004,2025-01-08,C004,Olivia Davis,Houston,TX,P020,Webcam,Electronics,65,1,65
+O005,2025-01-09,C005,William Wilson,Phoenix,AZ,P009,Desk Chair,Furniture,120,1,120
+O005,2025-01-09,C005,William Wilson,Phoenix,AZ,P014,Water Bottle,Accessories,15,3,45
+O006,2025-01-10,C006,Sophia Moore,Philadelphia,PA,P007,Printer,Electronics,150,1,150
+O006,2025-01-10,C006,Sophia Moore,Philadelphia,PA,P017,Pen Pack,Stationery,8,4,32
+O007,2025-01-11,C007,James Taylor,San Antonio,TX,P008,Headphones,Electronics,75,2,150
+O007,2025-01-11,C007,James Taylor,San Antonio,TX,P015,Backpack,Accessories,45,1,45
+O008,2025-01-12,C008,Isabella Anderson,San Diego,CA,P010,Office Desk,Furniture,220,1,220
+O008,2025-01-12,C008,Isabella Anderson,San Diego,CA,P018,Desk Lamp,Furniture,35,2,70
+O009,2025-01-13,C009,Benjamin Thomas,Dallas,TX,P011,Bookshelf,Furniture,180,1,180
+O009,2025-01-13,C009,Benjamin Thomas,Dallas,TX,P019,USB Drive,Electronics,20,2,40
+O010,2025-01-14,C010,Mia Jackson,San Jose,CA,P012,Coffee Table,Furniture,140,1,140
+O010,2025-01-14,C010,Mia Jackson,San Jose,CA,P016,Notebook,Stationery,5,10,50
+O011,2025-01-15,C011,Lucas White,Austin,TX,P013,Sofa,Furniture,550,1,550
+O011,2025-01-15,C011,Lucas White,Austin,TX,P017,Pen Pack,Stationery,8,5,40
+O012,2025-01-16,C012,Charlotte Harris,Jacksonville,FL,P001,Laptop,Electronics,800,1,800
+O012,2025-01-16,C012,Charlotte Harris,Jacksonville,FL,P006,Mouse,Electronics,25,2,50
+O013,2025-01-17,C013,Henry Martin,Fort Worth,TX,P002,Smartphone,Electronics,600,2,1200
+O013,2025-01-17,C013,Henry Martin,Fort Worth,TX,P014,Water Bottle,Accessories,15,2,30
+O014,2025-01-18,C014,Amelia Thompson,Columbus,OH,P003,Tablet,Electronics,300,1,300
+O014,2025-01-18,C014,Amelia Thompson,Columbus,OH,P015,Backpack,Accessories,45,1,45
+O015,2025-01-19,C015,Alexander Garcia,Charlotte,NC,P004,Monitor,Electronics,250,2,500
+O015,2025-01-19,C015,Alexander Garcia,Charlotte,NC,P020,Webcam,Electronics,65,1,65
+O016,2025-01-20,C016,Evelyn Martinez,Indianapolis,IN,P005,Keyboard,Electronics,40,3,120
+O016,2025-01-20,C016,Evelyn Martinez,Indianapolis,IN,P018,Desk Lamp,Furniture,35,1,35
+O017,2025-01-21,C017,Daniel Robinson,Seattle,WA,P007,Printer,Electronics,150,1,150
+O017,2025-01-21,C017,Daniel Robinson,Seattle,WA,P019,USB Drive,Electronics,20,4,80
+O018,2025-01-22,C018,Harper Clark,Denver,CO,P008,Headphones,Electronics,75,1,75
+O018,2025-01-22,C018,Harper Clark,Denver,CO,P016,Notebook,Stationery,5,8,40
+O019,2025-01-23,C019,Matthew Lewis,Boston,MA,P009,Desk Chair,Furniture,120,2,240
+O019,2025-01-23,C019,Matthew Lewis,Boston,MA,P017,Pen Pack,Stationery,8,6,48
+O020,2025-01-24,C020,Abigail Walker,Nashville,TN,P010,Office Desk,Furniture,220,1,220
+O020,2025-01-24,C020,Abigail Walker,Nashville,TN,P014,Water Bottle,Accessories,15,5,75
+O021,2025-01-25,C001,John Smith,New York,NY,P011,Bookshelf,Furniture,180,1,180
+O022,2025-01-26,C002,Emma Johnson,Los Angeles,CA,P012,Coffee Table,Furniture,140,1,140
+O023,2025-01-27,C003,Michael Brown,Chicago,IL,P013,Sofa,Furniture,550,1,550
+O024,2025-01-28,C004,Olivia Davis,Houston,TX,P001,Laptop,Electronics,800,1,800
+O025,2025-01-29,C005,William Wilson,Phoenix,AZ,P002,Smartphone,Electronics,600,1,600
+O026,2025-01-30,C006,Sophia Moore,Philadelphia,PA,P003,Tablet,Electronics,300,2,600
+O027,2025-02-01,C007,James Taylor,San Antonio,TX,P004,Monitor,Electronics,250,1,250
+O028,2025-02-02,C008,Isabella Anderson,San Diego,CA,P005,Keyboard,Electronics,40,4,160
+O029,2025-02-03,C009,Benjamin Thomas,Dallas,TX,P006,Mouse,Electronics,25,3,75
+O030,2025-02-04,C010,Mia Jackson,San Jose,CA,P020,Webcam,Electronics,65,2,130

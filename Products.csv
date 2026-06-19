@@ -1,0 +1,21 @@
+Product_ID,Product_Name,Category,Price
+P001,Laptop,Electronics,800
+P002,Smartphone,Electronics,600
+P003,Tablet,Electronics,300
+P004,Monitor,Electronics,250
+P005,Keyboard,Electronics,40
+P006,Mouse,Electronics,25
+P007,Printer,Electronics,150
+P008,Headphones,Electronics,75
+P009,Desk Chair,Furniture,120
+P010,Office Desk,Furniture,220
+P011,Bookshelf,Furniture,180
+P012,Coffee Table,Furniture,140
+P013,Sofa,Furniture,550
+P014,Water Bottle,Accessories,15
+P015,Backpack,Accessories,45
+P016,Notebook,Stationery,5
+P017,Pen Pack,Stationery,8
+P018,Desk Lamp,Furniture,35
+P019,USB Drive,Electronics,20
+P020,Webcam,Electronics,65
